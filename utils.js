@@ -1,4 +1,4 @@
-const restaurants = require("./data/restaurants");
+const restaurants = require("./restaurants");
 
 // ─── 거리 계산 (Haversine) ───────────────────────────
 function calcDistance(lat1, lng1, lat2, lng2) {
